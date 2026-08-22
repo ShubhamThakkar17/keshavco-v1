@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Keshav Consultancy — Coming Soon</title>
+<meta name="description" content="Keshav Consultancy is a digital marketing, branding and business strategy agency. A premium business growth partner, launching soon." />
+<meta name="theme-color" content="#0F172A" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Keshav Consultancy — Coming Soon" />
+<meta property="og:description" content="Digital marketing, branding and business strategy. A premium business growth partner, launching soon." />
+<meta property="og:image" content="assets/og-image.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="backdrop" aria-hidden="true">
+  <div class="grid-layer"></div>
+  <div class="glow glow--indigo"></div>
+  <div class="glow glow--purple"></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Keshav Consultancy home">
+    <span class="brand__mark" aria-hidden="true">KC</span>
+    <span class="brand__word">Keshav Consultancy</span>
+  </a>
+  <span class="status-pill">
+    <span class="status-pill__dot" aria-hidden="true"></span>
+    Launching soon
+  </span>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="eyebrow">Digital Marketing &middot; Branding &middot; Business Strategy</p>
+
+    <h1 class="hero__title">
+      Growth, <span class="accent">engineered.</span>
+    </h1>
+
+    <p class="hero__lede">
+      We are building a premium business growth partner &mdash; a sophisticated,
+      tech-forward practice that bridges established reliability with future-proof
+      innovation. The full experience arrives shortly.
+    </p>
+
+    <div class="countdown" role="group" aria-label="Time remaining until launch">
+      <div class="countdown__unit">
+        <span class="countdown__value" id="cd-days">--</span>
+        <span class="countdown__label">Days</span>
+      </div>
+      <div class="countdown__unit">
+        <span class="countdown__value" id="cd-hours">--</span>
+        <span class="countdown__label">Hours</span>
+      </div>
+      <div class="countdown__unit">
+        <span class="countdown__value" id="cd-minutes">--</span>
+        <span class="countdown__label">Minutes</span>
+      </div>
+      <div class="countdown__unit">
+        <span class="countdown__value" id="cd-seconds">--</span>
+        <span class="countdown__label">Seconds</span>
+      </div>
+    </div>
+    <p class="countdown__note" id="countdown-note">Counting down to launch day.</p>
+
+    <!--
+      Wire up a real mailing list by setting data-endpoint to your form handler
+      (Formspree, Mailchimp, Buttondown, your own API...). While it is empty the
+      form validates the address and shows the confirmation state locally.
+    -->
+    <form class="signup" id="signup-form" data-endpoint="" novalidate>
+      <label class="sr-only" for="email">Work email address</label>
+      <div class="signup__row">
+        <input
+          class="signup__input"
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@company.com"
+          autocomplete="email"
+          required
+          aria-describedby="signup-message"
+        />
+        <button class="btn btn--primary" type="submit" id="signup-button">
+          Get early access
+        </button>
+      </div>
+      <p class="signup__message" id="signup-message" role="status" aria-live="polite"></p>
+      <p class="signup__fineprint">
+        Launch notice and one strategy note a month. No noise, unsubscribe anytime.
+      </p>
+    </form>
+  </section>
+
+  <section class="pillars" aria-label="What we do">
+    <article class="pillar">
+      <span class="pillar__icon pillar__icon--indigo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 17l5-5 4 4 8-8" /><path d="M15 8h6v6" />
+        </svg>
+      </span>
+      <h2 class="pillar__title">Digital Marketing</h2>
+      <p class="pillar__body">
+        Performance campaigns, search and social built on clean measurement &mdash;
+        so every rupee of spend is traceable to pipeline.
+      </p>
+    </article>
+
+    <article class="pillar">
+      <span class="pillar__icon pillar__icon--purple" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="3.5" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" />
+        </svg>
+      </span>
+      <h2 class="pillar__title">Branding</h2>
+      <p class="pillar__body">
+        Positioning, identity systems and messaging that make a business
+        recognisable, credible and impossible to confuse with the field.
+      </p>
+    </article>
+
+    <article class="pillar">
+      <span class="pillar__icon pillar__icon--green" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+        </svg>
+      </span>
+      <h2 class="pillar__title">Business Strategy</h2>
+      <p class="pillar__body">
+        Market, offer and go-to-market decisions made with evidence &mdash;
+        the operating plan that turns growth ambition into a roadmap.
+      </p>
+    </article>
+  </section>
+
+  <section class="cta-strip">
+    <div class="cta-strip__text">
+      <h2 class="cta-strip__title">Can&rsquo;t wait for launch?</h2>
+      <p class="cta-strip__body">We are taking a limited number of growth consultations before the doors open.</p>
+    </div>
+    <a class="btn btn--ghost" href="mailto:hello@keshavconsultancy.com?subject=Growth%20consultation%20enquiry">
+      Book a growth consultation
+    </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__brand">
+    <span class="brand__word brand__word--footer">Keshav Consultancy</span>
+    <p class="site-footer__tagline">Strategic &middot; Intelligent &middot; Modern &middot; Growth-oriented</p>
+  </div>
+  <nav class="site-footer__links" aria-label="Footer">
+    <a href="mailto:hello@keshavconsultancy.com">hello@keshavconsultancy.com</a>
+    <a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn</a>
+  </nav>
+  <p class="site-footer__legal">
+    &copy; <span id="year">2026</span> Keshav Consultancy. All rights reserved.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
