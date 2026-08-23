@@ -67,8 +67,9 @@ sizes to its container, so without one the section collapses before the iframe
 loads. The booking section is deliberately a single column: `month_view` needs
 the full page width or Cal falls back to its narrow slots view.
 
-**Contact details** — the `hello@keshavconsultancy.com` address and the
-LinkedIn URL are placeholders; search `index.html` for both and swap them in.
+**Contact details** — `hello@keshavco.com` is the live contact address, used in
+the footer link and in the signup form's error message. The LinkedIn URL is
+still a placeholder pointing at `linkedin.com`; search `index.html` for it.
 
 **Brand colors and type** — every value lives in the `:root` block at the top
 of `styles.css`. The page runs on a light surface with a deep navy footer, as

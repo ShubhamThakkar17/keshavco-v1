@@ -121,7 +121,7 @@ var LAUNCH_DATE = '2026-10-01T09:00:00+05:30';
         })
         .catch(function () {
           if (button) { button.disabled = false; button.textContent = 'Get early access'; }
-          setMessage('Something went wrong. Please try again, or email hello@keshavconsultancy.com.', 'error');
+          setMessage('Something went wrong. Please try again, or email hello@keshavco.com.', 'error');
         });
     });
 
