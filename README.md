@@ -11,14 +11,14 @@ type and Inter for body copy.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The page: hero, launch countdown, email capture, three service pillars, consultation CTA |
+| `index.html` | The page: hero, launch countdown, email capture, three service pillars, Cal.com booking section |
 | `styles.css` | All styling and brand tokens (CSS custom properties at the top of the file) |
-| `script.js` | Countdown timer, email validation, mailing-list submit, footer year |
+| `script.js` | Countdown timer, email validation, mailing-list submit, Cal embed fallback, footer year |
 | `assets/favicon.svg` | KC monogram favicon |
 | `assets/og-image.svg` | Social share card |
 
-No build step and no dependencies — the only external request is the Google
-Fonts stylesheet.
+No build step and no dependencies. The only external requests are the Google
+Fonts stylesheet and the Cal.com embed script.
 
 ## Run it locally
 
@@ -50,11 +50,29 @@ It POSTs `{"email": "..."}` as JSON. With the attribute empty the form still
 validates the address and shows the confirmation state, so the page is
 demo-ready out of the box.
 
+**Booking** — the discovery-call section embeds Cal.com inline, event
+`hello-kc/discovery`, namespace `discovery`, brand colour pinned to the brand
+purple `#7C3AED` and the widget forced to its light theme so it matches the
+page. To point it at a different event type, change `calLink` in the embed
+script in `index.html` and the two `https://cal.com/hello-kc/discovery`
+fallback links.
+
+The embed is third-party script, so it can be blocked by ad blockers or a
+corporate proxy. `script.js` watches for that: if no iframe has mounted after
+six seconds it hides the empty container and shows a direct link to the Cal.com
+booking page instead.
+
+`.cal-embed` in `styles.css` carries an explicit `min-height` — the Cal embed
+sizes to its container, so without one the section collapses before the iframe
+loads. The booking section is deliberately a single column: `month_view` needs
+the full page width or Cal falls back to its narrow slots view.
+
 **Contact details** — the `hello@keshavconsultancy.com` address and the
 LinkedIn URL are placeholders; search `index.html` for both and swap them in.
 
 **Brand colors and type** — every value lives in the `:root` block at the top
-of `styles.css`.
+of `styles.css`. The page runs on a light surface with a deep navy footer, as
+per the brand guidelines sheet.
 
 ## Deploy
 

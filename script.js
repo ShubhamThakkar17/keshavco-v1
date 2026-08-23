@@ -132,4 +132,23 @@ var LAUNCH_DATE = '2026-10-01T09:00:00+05:30';
       });
     }
   }
+
+  /* --------------------------------------------------- Cal.com embed fallback */
+
+  // The embed script is third-party: ad blockers, corporate proxies and offline
+  // visitors can all stop it mounting. If no iframe has appeared by the time the
+  // grace period is up, surface a direct link instead of an empty white box.
+  var calBox      = document.getElementById('my-cal-inline-discovery');
+  var calFallback = document.getElementById('cal-fallback');
+
+  if (calBox && calFallback) {
+    setTimeout(function () {
+      if (!calBox.querySelector('iframe')) {
+        calFallback.hidden = false;
+        calBox.style.display = 'none';
+        var aside = document.querySelector('.booking__aside');
+        if (aside) aside.hidden = true;   // the fallback already links out
+      }
+    }, 6000);
+  }
 })();
