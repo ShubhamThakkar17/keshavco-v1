@@ -10,8 +10,10 @@
   --navy:        #0F172A;
   --indigo:      #4F46E5;
   --indigo-600:  #4338CA;
+  --blue:        #2563EB;   /* the mark's royal blue, between navy and violet */
   --purple:      #7C3AED;
   --green:       #22C55E;
+  --green-ink:   #16A34A;   /* green that clears contrast on the light surface */
 
   --page:        #F5F7FB;
   --card:        #FFFFFF;
@@ -126,7 +128,7 @@ a { color: inherit; }
   place-items: center;
   width: 40px; height: 40px;
   border-radius: 11px;
-  background: linear-gradient(135deg, var(--indigo), var(--purple));
+  background: linear-gradient(150deg, var(--blue) 5%, var(--indigo) 45%, var(--purple) 95%);
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 14px;
@@ -204,6 +206,19 @@ main {
 }
 .eyebrow--accent { color: var(--purple); margin-bottom: 14px; }
 
+/* "Strategy. Branding. Digital. Growth." — the lockup colours each word, so
+   the page does too. Light surface here, lifted variants in the footer. */
+.tagline { display: inline; }
+.tagline .t-strategy { color: var(--ink); }
+.tagline .t-branding { color: var(--blue); }
+.tagline .t-digital  { color: var(--purple); }
+.tagline .t-growth   { color: var(--green-ink); }
+
+.site-footer__tagline .t-strategy { color: #E2E8F0; }
+.site-footer__tagline .t-branding { color: #60A5FA; }
+.site-footer__tagline .t-digital  { color: #A78BFA; }
+.site-footer__tagline .t-growth   { color: #4ADE80; }
+
 .hero__title {
   font-size: clamp(44px, 8.5vw, 82px);
   font-weight: 800;
@@ -212,7 +227,7 @@ main {
 }
 
 .accent {
-  background: linear-gradient(100deg, var(--indigo) 10%, var(--purple) 90%);
+  background: linear-gradient(100deg, var(--blue) 0%, var(--indigo) 45%, var(--purple) 95%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -518,9 +533,19 @@ main {
 
 .brand__word--footer { color: #F8FAFC; }
 
+.site-footer__rule {
+  height: 2px;
+  width: 100%;
+  max-width: 260px;
+  margin: 10px 0 9px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--purple), var(--blue) 50%, var(--green));
+}
+
 .site-footer__tagline {
-  margin-top: 5px;
-  font-size: 13px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   color: #94A3B8;
 }
 

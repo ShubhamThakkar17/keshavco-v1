@@ -22,7 +22,7 @@
   <text x="112" y="115" text-anchor="middle" font-family="Sora, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">KC</text>
   <text x="164" y="115" font-family="Sora, Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#0F172A">Keshav Consultancy</text>
 
-  <text x="80" y="300" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#64748B">DIGITAL MARKETING · BRANDING · BUSINESS STRATEGY</text>
+  <text x="80" y="300" font-family="Inter, Segoe UI, sans-serif" font-size="21" font-weight="600" letter-spacing="3"><tspan fill="#0F172A">STRATEGY.</tspan><tspan fill="#2563EB"> BRANDING.</tspan><tspan fill="#7C3AED"> DIGITAL.</tspan><tspan fill="#16A34A"> GROWTH.</tspan></text>
   <text x="80" y="390" font-family="Sora, Segoe UI, sans-serif" font-size="82" font-weight="800" fill="#0F172A">Growth, engineered.</text>
   <text x="80" y="452" font-family="Inter, Segoe UI, sans-serif" font-size="26" fill="#475569">A premium business growth partner — launching soon.</text>
 

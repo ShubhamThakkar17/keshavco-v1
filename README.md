@@ -73,7 +73,22 @@ still a placeholder pointing at `linkedin.com`; search `index.html` for it.
 
 **Brand colors and type** — every value lives in the `:root` block at the top
 of `styles.css`. The page runs on a light surface with a deep navy footer, as
-per the brand guidelines sheet.
+per the brand guidelines sheet. `--blue: #2563EB` is the royal blue the logo
+mark ramps through; the headline and monogram gradients run navy → blue →
+violet to echo it.
+
+**Tagline** — "Strategy. Branding. Digital. Growth." is set word by word in the
+brand colours, as the logo lockup sets it (`.tagline` in `styles.css`). It
+appears in the hero eyebrow and the footer, with lifted colour variants in the
+footer so each word clears contrast on navy.
+
+**Logo assets — still to add.** The header still shows the placeholder `KC`
+monogram (`.brand__mark`) and the footer a text wordmark. Drop the real mark
+and lockup into `assets/` and swap them in at those two spots; the favicon
+(`assets/favicon.svg`) and the social card (`assets/og-image.svg`) are
+placeholder artwork built from the same palette and should be regenerated from
+the real mark too. Note the mark's outer petals are near-navy, so it needs a
+light chip behind it to stay legible on the navy footer.
 
 ## Deploy
 
