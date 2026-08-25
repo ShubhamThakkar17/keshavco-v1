@@ -14,7 +14,11 @@ type and Inter for body copy.
 | `index.html` | The page: hero, launch countdown, email capture, three service pillars, Cal.com booking section |
 | `styles.css` | All styling and brand tokens (CSS custom properties at the top of the file) |
 | `script.js` | Countdown timer, email validation, mailing-list submit, Cal embed fallback, footer year |
-| `assets/favicon.svg` | KC monogram favicon |
+| `assets/logo-1.png` | Source horizontal lockup (1693×929, opaque white ground) |
+| `assets/logo-2.png`, `assets/brandkit-1.png` | Source vertical lockup and brand sheet — reference only, not used by the page |
+| `assets/logomark.png` | Source mark, 1254×1254 with real transparency |
+| `assets/logo-lockup.png` | Lockup used on the page — cropped, background keyed out, 400px wide |
+| `assets/favicon.png`, `assets/apple-touch-icon.png` | Icons derived from `logomark.png` |
 | `assets/og-image.svg` | Social share card |
 
 No build step and no dependencies. The only external requests are the Google
@@ -82,13 +86,32 @@ brand colours, as the logo lockup sets it (`.tagline` in `styles.css`). It
 appears in the hero eyebrow and the footer, with lifted colour variants in the
 footer so each word clears contrast on navy.
 
-**Logo assets — still to add.** The header still shows the placeholder `KC`
-monogram (`.brand__mark`) and the footer a text wordmark. Drop the real mark
-and lockup into `assets/` and swap them in at those two spots; the favicon
-(`assets/favicon.svg`) and the social card (`assets/og-image.svg`) are
-placeholder artwork built from the same palette and should be regenerated from
-the real mark too. Note the mark's outer petals are near-navy, so it needs a
-light chip behind it to stay legible on the navy footer.
+**Logo assets.** The header and footer both use `assets/logo-lockup.png`,
+derived from `logo-1.png` rather than pointing at it directly. The source is
+1.07 MB, its artwork fills only 1205×442 of a 1693×929 canvas, and its ground
+is *opaque* near-white (`rgb(254,254,253)`) — which would show as a pale
+rectangle on the page and a white slab in the footer. The derived file is
+cropped to the artwork, resized to 400px wide (76 KB), and has the near-white
+ground faded to alpha. The keying only reduces opacity on pixels close to
+white and never rewrites a colour channel, so the brand colours stay exact and
+any residual fringe is white — invisible on both the light page and the footer
+chip.
+
+The footer puts the lockup on a white chip: its wordmark and outer petals are
+near-navy and would otherwise disappear against the navy footer.
+
+`favicon.png` (64px) and `apple-touch-icon.png` (180px) come from
+`logomark.png`, cropped to the artwork and padded to a square. They are
+generated rather than referenced directly because the source is 429 KB at
+1254px — far more than a tab icon needs.
+
+To regenerate any of these after a logo change, re-crop to the artwork bounds
+and resize; the source files stay in `assets/` for that purpose.
+
+**Social card — still a placeholder.** `assets/og-image.svg` is hand-built
+artwork that predates the real logo, and SVG is not reliably rendered by
+social scrapers (LinkedIn, WhatsApp and X generally ignore it). It should be
+replaced by a 1200×630 PNG built from the real lockup and set in Sora.
 
 ## Deploy
 

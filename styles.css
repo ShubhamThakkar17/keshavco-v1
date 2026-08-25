@@ -123,26 +123,12 @@ a { color: inherit; }
   text-decoration: none;
 }
 
-.brand__mark {
-  display: grid;
-  place-items: center;
-  width: 40px; height: 40px;
-  border-radius: 11px;
-  background: linear-gradient(150deg, var(--blue) 5%, var(--indigo) 45%, var(--purple) 95%);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 14px;
-  letter-spacing: 0.02em;
-  color: #fff;
-  flex: none;
-}
-
-.brand__word {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(16px, 2.4vw, 19px);
-  letter-spacing: -0.02em;
-  color: var(--ink);
+/* Width is fixed and height derives from it, so the row never reflows while
+   the image loads (the <img> also carries its intrinsic width/height). */
+.brand__logo {
+  display: block;
+  width: 136px;
+  height: auto;
 }
 
 .site-header__actions {
@@ -214,10 +200,6 @@ main {
 .tagline .t-digital  { color: var(--purple); }
 .tagline .t-growth   { color: var(--green-ink); }
 
-.site-footer__tagline .t-strategy { color: #E2E8F0; }
-.site-footer__tagline .t-branding { color: #60A5FA; }
-.site-footer__tagline .t-digital  { color: #A78BFA; }
-.site-footer__tagline .t-growth   { color: #4ADE80; }
 
 .hero__title {
   font-size: clamp(44px, 8.5vw, 82px);
@@ -531,23 +513,16 @@ main {
   flex-wrap: wrap;
 }
 
-.brand__word--footer { color: #F8FAFC; }
-
-.site-footer__rule {
-  height: 2px;
-  width: 100%;
-  max-width: 260px;
-  margin: 10px 0 9px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, var(--purple), var(--blue) 50%, var(--green));
+/* The lockup's wordmark and outer petals are near-navy and would disappear
+   against the navy footer, so it sits on a light chip. */
+.site-footer__chip {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: #FFFFFF;
 }
 
-.site-footer__tagline {
-  font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #94A3B8;
-}
+.site-footer__chip .brand__logo { width: 158px; }
 
 .site-footer__links {
   display: flex;
@@ -575,9 +550,9 @@ main {
 
 @media (max-width: 640px) {
   .site-header { padding-top: 22px; }
-  .brand { gap: 10px; }
-  .brand__mark { width: 36px; height: 36px; border-radius: 10px; font-size: 13px; }
-  .brand__word { font-size: 15px; white-space: nowrap; }
+  .brand__logo { width: 116px; }
+  .site-footer__chip { padding: 10px 14px; }
+  .site-footer__chip .brand__logo { width: 148px; }
   .status-pill { padding: 5px 12px; font-size: 12px; }
   .site-header__cta { display: none; }
   .countdown { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 340px; }
@@ -587,9 +562,8 @@ main {
 }
 
 @media (max-width: 380px) {
-  /* Too narrow for the wordmark and the pill side by side — let the
-     wordmark wrap rather than push the page into horizontal scroll. */
-  .brand__word { white-space: normal; }
+  /* Too narrow for the lockup and the pill side by side. */
+  .brand__logo { width: 100px; }
   .status-pill { padding: 5px 10px; font-size: 11.5px; }
 }
 
